@@ -43,7 +43,7 @@ const zones = [
         positionX: 30.7,
         positionY: 9.6,
         diametre: 9.6,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_02_la_montagne_sacree.jpg",
         imageLoot: "images/listeLoot/ListeLoot2.png",
         imageAction: "images/listeAction/ActionZone2.png"
@@ -53,7 +53,7 @@ const zones = [
         positionX: 10.2,
         positionY: 30.3,
         diametre: 9.4,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_03_la_forge_ecarlate.jpg",
         imageLoot: "images/listeLoot/ListeLoot3.png",
         imageAction: "images/listeAction/ActionZone3.png"
@@ -163,7 +163,7 @@ const zones = [
         positionX: 5.5,
         positionY: 61.5,
         diametre: 9.4,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_14_le_refuge_de_lermite.jpg",
         imageLoot: "images/listeLoot/ListeLoot14.png",
         imageAction: "images/listeAction/ActionZone14.png"
