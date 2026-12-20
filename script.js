@@ -923,10 +923,18 @@ videoChargement.addEventListener("error", terminerChargement);
    ============================================================ */
 
 const sonFond = document.getElementById("sonFond");
+const boutonSon = document.getElementById("boutonSon");
+
 let tentativeSonEffectuee = false;
+let sonDesactiveManuellement = false;
 
 function lancerSonFond() {
-    if (!sonFond || !sonFond.paused || tentativeSonEffectuee) return;
+    if (
+		!sonFond ||
+		!sonFond.paused ||
+		tentativeSonEffectuee ||
+		sonDesactiveManuellement
+	) return;
 
     tentativeSonEffectuee = true;
     sonFond.volume = 0.25;
@@ -940,6 +948,30 @@ function lancerSonFond() {
             tentativeSonEffectuee = false;
         });
 }
+
+// Bouton On/Off du son
+boutonSon.addEventListener("click", () => {
+    if (!sonFond.paused) {
+        sonDesactiveManuellement = true;
+        sonFond.pause();
+    } else {
+        sonDesactiveManuellement = false;
+        tentativeSonEffectuee = false;
+        lancerSonFond();
+    }
+});
+
+// Actualisation du texte du bouton
+function actualiserBoutonSon() {
+    boutonSon.textContent = sonFond.paused
+        ? "Activer le son"
+        : "Couper le son";
+}
+
+sonFond.addEventListener("play", actualiserBoutonSon);
+sonFond.addEventListener("pause", actualiserBoutonSon);
+
+actualiserBoutonSon();
 
 // Si le navigateur bloque l'autoplay, le premier toucher ou clic relance la musique
 function activerSonAuPremierGeste() {
