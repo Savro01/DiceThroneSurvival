@@ -43,7 +43,7 @@ const zones = [
         positionX: 30.7,
         positionY: 9.6,
         diametre: 9.6,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_02_la_montagne_sacree.jpg",
         imageLoot: "images/listeLoot/ListeLoot2.png",
         imageAction: "images/listeAction/ActionZone2.png"
@@ -53,7 +53,7 @@ const zones = [
         positionX: 10.2,
         positionY: 30.3,
         diametre: 9.4,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_03_la_forge_ecarlate.jpg",
         imageLoot: "images/listeLoot/ListeLoot3.png",
         imageAction: "images/listeAction/ActionZone3.png"
@@ -93,7 +93,7 @@ const zones = [
         positionX: 89.9,
         positionY: 10.7,
         diametre: 8.8,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_07_la_tour_des_mages.jpg",
         imageLoot: "images/listeLoot/ListeLoot7.png",
         imageAction: "images/listeAction/ActionZone7.png"
@@ -153,7 +153,7 @@ const zones = [
         positionX: 19.5,
         positionY: 56.6,
         diametre: 9.4,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_13_la_citadelle_brisee.jpg",
         imageLoot: "images/listeLoot/ListeLoot13.png",
         imageAction: "images/listeAction/ActionZone13.png"
@@ -163,7 +163,7 @@ const zones = [
         positionX: 5.5,
         positionY: 61.5,
         diametre: 9.4,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_14_le_refuge_de_lermite.jpg",
         imageLoot: "images/listeLoot/ListeLoot14.png",
         imageAction: "images/listeAction/ActionZone14.png"
@@ -213,7 +213,7 @@ const zones = [
         positionX: 65.0,
         positionY: 84.8,
         diametre: 9.3,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_19_la_fosse_aux_damnes.jpg",
         imageLoot: "images/listeLoot/ListeLoot19.png",
         imageAction: "images/listeAction/ActionZone19.png"
