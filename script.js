@@ -63,7 +63,7 @@ const zones = [
         positionX: 31.3,
         positionY: 27.4,
         diametre: 9.3,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_04_le_cimetiere_des_titans.jpg",
         imageLoot: "images/listeLoot/ListeLoot4.png",
         imageAction: "images/listeAction/ActionZone4.png"
@@ -93,7 +93,7 @@ const zones = [
         positionX: 89.9,
         positionY: 10.7,
         diametre: 8.8,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_07_la_tour_des_mages.jpg",
         imageLoot: "images/listeLoot/ListeLoot7.png",
         imageAction: "images/listeAction/ActionZone7.png"
@@ -103,7 +103,7 @@ const zones = [
         positionX: 76.8,
         positionY: 28.6,
         diametre: 8.8,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_08_la_mer_de_nuages.jpg",
         imageLoot: "images/listeLoot/ListeLoot8.png",
         imageAction: "images/listeAction/ActionZone8.png"
@@ -153,7 +153,7 @@ const zones = [
         positionX: 19.5,
         positionY: 56.6,
         diametre: 9.4,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_13_la_citadelle_brisee.jpg",
         imageLoot: "images/listeLoot/ListeLoot13.png",
         imageAction: "images/listeAction/ActionZone13.png"
@@ -193,7 +193,7 @@ const zones = [
         positionX: 74,
         positionY: 68.5,
         diametre: 9,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_17_le_bastion_sombre.jpg",
         imageLoot: "images/listeLoot/ListeLoot17.png",
         imageAction: "images/listeAction/ActionZone17.png"
@@ -213,7 +213,7 @@ const zones = [
         positionX: 65.0,
         positionY: 84.8,
         diametre: 9.3,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_19_la_fosse_aux_damnes.jpg",
         imageLoot: "images/listeLoot/ListeLoot19.png",
         imageAction: "images/listeAction/ActionZone19.png"
@@ -232,7 +232,6 @@ const zones = [
     // Pour ajouter une zone, copie un objet et modifie ses valeurs.
     // États possibles : "normale", "dangereuse", "detruite"
 ];
-
 
 /* ============================================================
    03 — NAVIGATION DE LA CARTE
