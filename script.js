@@ -33,7 +33,7 @@ const zones = [
         positionX: 19.4,
         positionY: 11.0,
         diametre: 9.6,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_01_le_volcan.jpg",
         imageLoot: "images/listeLoot/ListeLoot1.png",
         imageAction: "images/listeAction/ActionZone1.png"
@@ -83,7 +83,7 @@ const zones = [
         positionX: 77.1,
         positionY: 11.2,
         diametre: 9.4,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_06_la_foret_des_brumes.jpg",
         imageLoot: "images/listeLoot/ListeLoot6.png",
         imageAction: "images/listeAction/ActionZone6.png"
@@ -113,7 +113,7 @@ const zones = [
         positionX: 87.3,
         positionY: 40.9,
         diametre: 8.9,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_09_laiguille_noire.jpg",
         imageLoot: "images/listeLoot/ListeLoot9.png",
         imageAction: "images/listeAction/ActionZone9.png"
@@ -183,7 +183,7 @@ const zones = [
         positionX: 44.5,
         positionY: 77.9,
         diametre: 9.4,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_16_le_colisee_eternel.jpg",
         imageLoot: "images/listeLoot/ListeLoot16.png",
         imageAction: "images/listeAction/ActionZone16.png"
@@ -203,7 +203,7 @@ const zones = [
         positionX: 91.5,
         positionY: 73.9,
         diametre: 9.3,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_18_le_marais_enchante.jpg",
         imageLoot: "images/listeLoot/ListeLoot18.png",
         imageAction: "images/listeAction/ActionZone18.png"
@@ -223,7 +223,7 @@ const zones = [
         positionX: 13.7,
         positionY: 90.3,
         diametre: 8.7,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_20_lile_deserte.jpg",
         imageLoot: "images/listeLoot/ListeLoot20.png",
         imageAction: "images/listeAction/ActionZone20.png"
