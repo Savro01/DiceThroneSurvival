@@ -33,7 +33,7 @@ const zones = [
         positionX: 19.4,
         positionY: 11.0,
         diametre: 9.6,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_01_le_volcan.jpg",
         imageLoot: "images/listeLoot/ListeLoot1.png",
         imageAction: "images/listeAction/ActionZone1.png"
@@ -73,7 +73,7 @@ const zones = [
         positionX: 51.6,
         positionY: 28.6,
         diametre: 8.9,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_05_les_chutes_majestueuses.jpg",
         imageLoot: "images/listeLoot/ListeLoot5.png",
         imageAction: "images/listeAction/ActionZone5.png"
@@ -83,7 +83,7 @@ const zones = [
         positionX: 77.1,
         positionY: 11.2,
         diametre: 9.4,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_06_la_foret_des_brumes.jpg",
         imageLoot: "images/listeLoot/ListeLoot6.png",
         imageAction: "images/listeAction/ActionZone6.png"
@@ -123,7 +123,7 @@ const zones = [
         positionX: 66.6,
         positionY: 45.6,
         diametre: 9,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_10_la_grotte_sous_marine.jpg",
         imageLoot: "images/listeLoot/ListeLoot10.png",
         imageAction: "images/listeAction/ActionZone10.png"
@@ -173,7 +173,7 @@ const zones = [
         positionX: 29.1,
         positionY: 73.5,
         diametre: 9.1,
-        etat: "normale",
+        etat: "dangereuse",
         image: "images/zones/zone_15_le_desert_aride.jpg",
         imageLoot: "images/listeLoot/ListeLoot15.png",
         imageAction: "images/listeAction/ActionZone15.png"
@@ -223,7 +223,7 @@ const zones = [
         positionX: 13.7,
         positionY: 90.3,
         diametre: 8.7,
-        etat: "dangereuse",
+        etat: "detruite",
         image: "images/zones/zone_20_lile_deserte.jpg",
         imageLoot: "images/listeLoot/ListeLoot20.png",
         imageAction: "images/listeAction/ActionZone20.png"
